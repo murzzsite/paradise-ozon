@@ -1,0 +1,37 @@
+{
+  "siteName": "Парадайс",
+  "siteUrl": "https://murzzsite.github.io/paradise-ozon",
+  "lang": "ru",
+  "repo": "murzzsite/paradise-ozon",
+  "ref": "EMM9R4YBG2",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Об экономике товара, запуске и ведении магазина на Ozon",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Агентство «Парадайс»",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Узнайте, стоит ли выходить на Ozon",
+  "ctaText": "Оставьте контакты и расскажите о товаре. Вернёмся с оценкой ниши или аудитом кабинета, бесплатно.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#contact",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [],
+  "indexNowKey": "c3c0a8c26aede5327e4576f58a26f928",
+  "previewSecret": "6a6d61fd133daab5",
+  "theme": {
+    "accent": "var(--violet)",
+    "bg": "var(--bg)",
+    "surface": "var(--surface)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--tint2)",
+    "accent-soft": "color-mix(in srgb, var(--violet) 9%, #ffffff)"
+  }
+}
