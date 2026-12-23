@@ -4,6 +4,7 @@ description: "Что включить в регулярный отчёт по м
 slug: "ezhenedelnyy-otchet-ozon"
 category: "Управление"
 status: draft
+notified: true
 ---
 
 ## Сначала исходные данные

@@ -1,7 +1,15 @@
 {
   "site": "https://murzzsite.github.io/paradise-ozon",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awaiting": [
+    {
+      "slug": "ezhenedelnyy-otchet-ozon",
+      "path": "articles/ezhenedelnyy-otchet-ozon.md",
+      "title": "Еженедельный отчёт по Ozon: какие показатели смотреть владельцу",
+      "description": "Что включить в регулярный отчёт по магазину и как использовать изменения для следующих решений.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/paradise-ozon/blog/preview/eb5fd18acd6d/ezhenedelnyy-otchet-ozon/"
+    },
     {
       "slug": "yunit-ekonomika-na-ozon",
       "path": "articles/kak-poschitat-yunit-ekonomiku-ozon.md",
