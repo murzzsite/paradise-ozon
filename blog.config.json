@@ -21,7 +21,9 @@
   "telegramNotify": true,
   "cadenceDays": 7,
   "homeLatest": 3,
-  "staticPages": [],
+  "staticPages": [
+    "/voprosy.html"
+  ],
   "indexNowKey": "c3c0a8c26aede5327e4576f58a26f928",
   "previewSecret": "6a6d61fd133daab5",
   "theme": {
