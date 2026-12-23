@@ -294,8 +294,8 @@
       </label>
       <label class="fld"><span>Категория товара или ссылка на кабинет</span><input type="text" name="niche" placeholder="Например: детская одежда"></label>
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-      <button class="btn btn--wide" type="submit"><span>Получить оценку бесплатно</span></button>
-      <p class="fine">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+      <label class="fine" style="display:flex;align-items:flex-start;gap:8px;margin:12px 0"><input type="checkbox" name="consent" required style="width:auto;flex:none;margin-top:3px"><span><a href="consent.html" target="_blank" rel="noopener">Даю согласие на обработку персональных данных</a>. <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a></span></label>
+    <button class="btn btn--wide" type="submit"><span>Получить оценку бесплатно</span></button>
     </form>
   </div>
 </section>
@@ -313,5 +313,5 @@
 <script src="motion.js" defer></script>
 <script src="script.js" defer></script>
 <script type="module" src="scene.js"></script>
-</body>
+<script src="cookie.js" defer></script></body>
 </html>

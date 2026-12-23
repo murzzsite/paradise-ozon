@@ -206,6 +206,8 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/EMM9R4YBG2'
     const btn = form.querySelector('button[type="submit"]'), label = btn.querySelector('span'), orig = label.textContent;
     const payload = {}; new FormData(form).forEach((v, k) => { payload[k] = v; });
     if (payload._gotcha) return;
+    if (!form.consent.checked) { label.textContent = 'Нужно согласие на обработку данных'; setTimeout(() => label.textContent = orig, 2500); return; }
+    delete payload.consent;
     if (!payload.name || !payload.phone) { label.textContent = 'Заполните имя и контакт'; setTimeout(() => label.textContent = orig, 2500); return; }
     const parts = ['Ситуация: ' + payload.segment];
     if (payload.niche) parts.push('Категория/кабинет: ' + payload.niche);
