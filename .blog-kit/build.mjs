@@ -295,12 +295,25 @@ for (const a of drafts) {
   draftReport.push({ slug: a.slug, path: a.rel, title: a.fm.h1 || a.fm.title, description: a.fm.description || '', reading_time: a.fm.reading_time, notified: !!a.fm.notified, preview_url: `${SITE}/blog/preview/${tok}/${a.slug}/` });
 }
 
+// Сохраняем старые ссылки на предпросмотр после публикации на основном домене.
+for (const [slug, destination] of Object.entries(CFG.externalArticles || {})) {
+  const dir = path.join(outBlog, 'preview', previewToken(slug), slug);
+  fs.mkdirSync(dir, { recursive: true });
+  const url = esc(destination);
+  fs.writeFileSync(path.join(dir, 'index.html'), `<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=${url}"><link rel="canonical" href="${url}"><title>Статья опубликована | Парадайс</title></head><body><main><h1>Статья опубликована</h1><p><a href="${url}">Читать на основном сайте агентства</a></p></main></body></html>
+`);
+}
+
 // список блога
+const officialBlogNote = CFG.officialBlogUrl
+  ? `<p class="b-empty"><a href="${esc(CFG.officialBlogUrl)}">Читать статьи на основном сайте агентства</a></p>`
+  : '<p class="b-empty">Первые статьи скоро появятся.</p>';
 const listBody = `
 <section class="b-list">
   <nav class="b-crumbs" aria-label="Хлебные крошки"><a href="${BASE}/">Главная</a><span>/</span><span>Блог</span></nav>
   <header class="b-head"><h1>${esc(CFG.blogTitle || 'Блог')}</h1><p class="b-lead">${esc(CFG.blogDescription || '')}</p></header>
-  ${published.length ? `<div class="b-grid">${published.map(a => cardHtml(a)).join('')}</div>` : '<p class="b-empty">Первые статьи скоро появятся.</p>'}
+  ${published.length ? `<div class="b-grid">${published.map(a => cardHtml(a)).join('')}</div>` : officialBlogNote}
 </section>`;
 fs.writeFileSync(path.join(outBlog, 'index.html'), page({
   title: `${CFG.blogTitle || 'Блог'} - ${CFG.siteName}`, description: CFG.blogDescription || `Статьи ${CFG.siteName}`, canonical: `${SITE}/blog/`, body: listBody,
@@ -309,9 +322,14 @@ fs.writeFileSync(path.join(outBlog, 'index.html'), page({
 }));
 
 // ---------- sitemap / feed / robots ----------
-const pages = (CFG.staticPages || ['/']).map(p => ({ loc: SITE + (p === '/' ? '/' : p), lastmod: TODAY, pr: p === '/' ? '1.0' : '0.5' }));
-const urls = [...pages, { loc: `${SITE}/blog/`, lastmod: published[0]?.date || TODAY, pr: '0.8' }, ...published.map(a => ({ loc: `${SITE}/blog/${a.slug}/`, lastmod: a.fm.updated || a.date, pr: '0.7' }))];
-fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.pr}</priority></url>`).join('\n')}\n</urlset>\n`);
+const sitemapPath = path.join(ROOT, 'sitemap.xml');
+if (CFG.noindex) {
+  fs.rmSync(sitemapPath, { force: true });
+} else {
+  const pages = (CFG.staticPages || ['/']).map(p => ({ loc: SITE + (p === '/' ? '/' : p), lastmod: TODAY, pr: p === '/' ? '1.0' : '0.5' }));
+  const urls = [...pages, { loc: `${SITE}/blog/`, lastmod: published[0]?.date || TODAY, pr: '0.8' }, ...published.map(a => ({ loc: `${SITE}/blog/${a.slug}/`, lastmod: a.fm.updated || a.date, pr: '0.7' }))];
+  fs.writeFileSync(sitemapPath, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.pr}</priority></url>`).join('\n')}\n</urlset>\n`);
+}
 
 const rfc = d => new Date(d + 'T09:00:00+03:00').toUTCString();
 const origin = new URL(SITE).origin;

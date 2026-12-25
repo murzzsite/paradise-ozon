@@ -16,14 +16,12 @@
   "ctaTitle": "Узнайте, стоит ли выходить на Ozon",
   "ctaText": "Оставьте контакты и расскажите о товаре. Вернёмся с оценкой ниши или аудитом кабинета, бесплатно.",
   "ctaButton": "Оставить заявку",
-  "ctaUrl": "/#contact",
+  "ctaUrl": "https://www.paradise-agency.ru/#zayavka",
   "disclaimer": "",
-  "telegramNotify": true,
+  "telegramNotify": false,
   "cadenceDays": 7,
   "homeLatest": 3,
-  "staticPages": [
-    "/voprosy.html"
-  ],
+  "staticPages": [],
   "indexNowKey": "c3c0a8c26aede5327e4576f58a26f928",
   "previewSecret": "6a6d61fd133daab5",
   "theme": {
@@ -35,5 +33,13 @@
     "soft": "var(--muted)",
     "line": "var(--tint2)",
     "accent-soft": "color-mix(in srgb, var(--violet) 9%, #ffffff)"
+  },
+  "noindex": true,
+  "officialBlogUrl": "https://www.paradise-agency.ru/stati",
+  "externalArticles": {
+    "ezhenedelnyy-otchet-ozon": "https://www.paradise-agency.ru/blog/ezhenedelnyy-otchet-ozon",
+    "yunit-ekonomika-na-ozon": "https://www.paradise-agency.ru/blog/yunit-ekonomika-na-ozon",
+    "kak-vybrat-agentstvo-po-ozon": "https://www.paradise-agency.ru/blog/kak-vybrat-agentstvo-po-ozon",
+    "vyhod-na-ozon-s-chego-nachat": "https://www.paradise-agency.ru/blog/vyhod-na-ozon-s-chego-nachat"
   }
 }

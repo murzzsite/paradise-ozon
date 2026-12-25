@@ -1,40 +1,7 @@
 {
   "site": "https://murzzsite.github.io/paradise-ozon",
   "updated": "2026-12-25",
-  "awaiting": [
-    {
-      "slug": "ezhenedelnyy-otchet-ozon",
-      "path": "articles/ezhenedelnyy-otchet-ozon.md",
-      "title": "Еженедельный отчёт по Ozon: какие показатели смотреть владельцу",
-      "description": "Что включить в регулярный отчёт по магазину и как использовать изменения для следующих решений.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://murzzsite.github.io/paradise-ozon/blog/preview/eb5fd18acd6d/ezhenedelnyy-otchet-ozon/"
-    },
-    {
-      "slug": "yunit-ekonomika-na-ozon",
-      "path": "articles/kak-poschitat-yunit-ekonomiku-ozon.md",
-      "title": "Юнит-экономика на Ozon: как посчитать прибыль с одной единицы",
-      "description": "Как посчитать прибыль с одной единицы на Ozon до закупки партии: себестоимость, комиссия, логистика, реклама и налог. Разбор на условном примере.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://murzzsite.github.io/paradise-ozon/blog/preview/f9556e3dd7f5/yunit-ekonomika-na-ozon/"
-    },
-    {
-      "slug": "kak-vybrat-agentstvo-po-ozon",
-      "path": "articles/kak-vybrat-agentstvo-po-ozon.md",
-      "title": "Как выбрать агентство по продвижению на Ozon и не слить бюджет",
-      "description": "Что спросить у агентства или менеджера по Ozon до договора: расчёт экономики, отчёты, доступы, оплата и кейсы. Признаки, при которых стоит отказаться.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://murzzsite.github.io/paradise-ozon/blog/preview/9df8c423f8b3/kak-vybrat-agentstvo-po-ozon/"
-    },
-    {
-      "slug": "vyhod-na-ozon-s-chego-nachat",
-      "path": "articles/vyhod-na-ozon-iz-offlayna.md",
-      "title": "Как выйти на Ozon: с чего начать офлайн-бизнесу и селлерам Wildberries",
-      "description": "С чего начать выход на Ozon, если есть розничный бизнес или продажи на Wildberries: проверка ниши, расчёт, пробная партия, запуск и контроль.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://murzzsite.github.io/paradise-ozon/blog/preview/fc99f68f44f8/vyhod-na-ozon-s-chego-nachat/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [],
   "published": []
 }
