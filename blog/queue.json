@@ -1,7 +1,16 @@
 {
   "site": "https://murzzsite.github.io/paradise-ozon",
   "updated": "2026-12-27",
-  "awaiting": [],
+  "awaiting": [
+    {
+      "slug": "pervaya-partiya-na-ozon",
+      "path": "articles/pervaya-partiya-na-ozon.md",
+      "title": "Что собрать для оценки первой партии на Ozon",
+      "description": "Какие вводные нужны для оценки товара на Ozon до закупки: размеры, упаковка, расходы, возвраты и критерий первой проверки.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/paradise-ozon/blog/preview/b5a7c057a29f/pervaya-partiya-na-ozon/"
+    }
+  ],
   "scheduled": [],
   "published": []
 }
